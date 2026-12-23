@@ -176,7 +176,7 @@ export function HeroSection({
               </div>
             ) : (
               <div className="animate-scale-in">
-                <SurveyCard
+                <SurveyCard companyName={brand.companyName}
                   recordCompanyName={brand.companyName}
                   initialAddress={initialAddress}
                   initialStep={2}

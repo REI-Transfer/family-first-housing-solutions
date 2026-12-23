@@ -146,7 +146,7 @@ export function Header({
             >
               Close
             </button>
-            <SurveyCard
+            <SurveyCard companyName={brand.companyName}
               recordCompanyName={brand.companyName}
               initialAddress={address}
               initialStep={address ? 2 : undefined}
